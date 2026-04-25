@@ -4,7 +4,7 @@ I am Nursima, a passionate Full Stack Developer with a focus on building modern,
 
 ---
 
-## 🛠️ Expertise
+## 🛠️ Experience
 
 **Languages**
 - JavaScript
