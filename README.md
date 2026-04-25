@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**nrsmadmrl/nrsmadmrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am Nursima, a passionate Full Stack Developer with a focus on building modern, scalable web applications. I enjoy working with both frontend and backend technologies and I am always eager to learn new tools and best practices in software development.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Expertise
+
+**Languages**
+- JavaScript
+- Python
+- Java
+
+**Frontend**
+- React.js
+
+**Backend**
+- Node.js
+- RESTful APIs
+
+---
+
+## 🌱 I'm currently learning
+
+- Advanced backend architecture & system design
+- Database optimization and cloud deployment
+- Software engineering best practices & clean code principles
+
+---
+
+##
+---
+
+## 📫 links
+
+- LinkedIn: [github.com/nrsmadmrl](www.linkedin.com/in/nursima-demirel)
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nrsmadmrl&show_icons=true&theme=default&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nrsmadmrl&layout=compact&theme=default&hide_border=true)
